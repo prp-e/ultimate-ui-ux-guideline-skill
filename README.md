@@ -30,6 +30,12 @@ Start a new Codex turn and invoke `$ultimate-ui-ux-guideline`. For example:
 
 [**After Hours**](examples/after-hours/index.html) is a responsive high-heels storefront with embedded product photography, size selection, and a browser-local shopping bag. After cloning the repository, open `examples/after-hours/index.html` in a browser. The demo uses HTML, vanilla JavaScript, and Tailwind via CDN. Products and prices are fictional, and the demo has no checkout.
 
+### After Hours screenshots
+
+| Desktop | Mobile |
+| --- | --- |
+| <img src="examples/after-hours/desktop.jpg" alt="Desktop storefront with a split hero and three products in a row" width="600"> | <img src="examples/after-hours/mobile.jpg" alt="Mobile storefront with the hero and products stacked vertically" width="195"> |
+
 ## Use the offline catalog directly
 
 From the repository root, run either command with Python 3. The catalog requires no extra Python packages.
